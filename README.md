@@ -124,12 +124,8 @@ Kruskal-Wallis tests showed significant differences across damage levels for all
 
 ```
 .
-├── data/               # Place the downloaded dataset here (not tracked)
 ├── figures/            # Framework figure and generated maps
-├── notebooks/          # EDA, spatial diagnostics, modelling
-├── src/                # Preprocessing, spatial features, models, evaluation
-├── README.md           # Project outline
-└── requirements.txt    # Libraries
+└── README.md           # Project outline
 ```
 
 ## Code Availability
