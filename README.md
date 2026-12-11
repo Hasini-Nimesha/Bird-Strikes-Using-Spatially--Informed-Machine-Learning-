@@ -189,6 +189,5 @@ Data used in this study were obtained from the publicly available bird-strike da
 
 For questions about the code or the paper, please contact:
 
-- **Pubudu Sanjeewani** (corresponding author): pubudu.sanjeewani@rmit.edu.au
-
-School of Computing Technologies, RMIT University, Melbourne, Victoria 3000, Australia
+- **Hasini Nimesha**: hasini.n.subasingha@student.uts.edu.au (Faculty of Science, University of Technology Sydney, Sydney, Australia)
+- **Pubudu Sanjeewani** (corresponding author): pubudu.sanjeewani@rmit.edu.au (School of Computing Technologies, RMIT University, Melbourne, Victoria 3000, Australia)
