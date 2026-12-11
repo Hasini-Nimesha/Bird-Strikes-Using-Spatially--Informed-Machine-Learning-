@@ -4,7 +4,11 @@ This repository contains the code used for modeling the spatial epidemiology of 
 
 ## Framework
 
-![Framework](figures/BirdStrikesMethodology.png)
+<p align="center">
+  <img src="figures/BirdStrikesMethodology.png" alt="Framework" width="60%">
+  <br>
+  <em>Integration of spatial dependencies into the classification algorithms.</em>
+</p>
 
 ## Overview
 
