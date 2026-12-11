@@ -125,7 +125,8 @@ Kruskal-Wallis tests showed significant differences across damage levels for all
 ```
 .
 ├── figures/            # Framework figure and generated maps
-└── README.md           # Project outline
+├── README.md           # Project outline
+└── requirements.txt    # Libraries
 ```
 
 ## Code Availability
