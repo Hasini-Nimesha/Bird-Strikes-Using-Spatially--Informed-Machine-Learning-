@@ -168,19 +168,6 @@ Future work will extend the framework to additional regions and data sources, an
 }
 ```
 
-Please also cite the dataset:
-
-```bibtex
-@misc{rahaman2024birdstrike,
-  author    = {Rahaman, Shafeeq Ur and Abdul, Mahe Jabeen},
-  title     = {Visualization of Bird Strike Data in Commercial Aviation: A Comprehensive Overview},
-  year      = {2024},
-  publisher = {IEEE DataPort},
-  doi       = {10.21227/v706-gp82},
-  url       = {https://doi.org/10.21227/v706-gp82}
-}
-```
-
 ## Acknowledgments
 
 Data used in this study were obtained from the publicly available bird-strike dataset distributed through IEEE DataPort, derived from the FAA Wildlife Strike Database. The authors used ChatGPT (OpenAI) to assist with code development, data analysis and manuscript drafting, and reviewed and edited all content, taking full responsibility for the work.
