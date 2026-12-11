@@ -169,10 +169,6 @@ Future work will extend the framework to additional regions and data sources, an
 }
 ```
 
-## Acknowledgments
-
-Data used in this study were obtained from the publicly available bird-strike dataset distributed through IEEE DataPort, derived from the FAA Wildlife Strike Database. The authors used ChatGPT (OpenAI) to assist with code development, data analysis and manuscript drafting, and reviewed and edited all content, taking full responsibility for the work.
-
 ## Contact
 
 For questions about the code or the paper, please contact:
