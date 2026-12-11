@@ -18,11 +18,15 @@ This work develops a **spatially informed machine learning framework** that embe
 
 ### Main Contributions
 
-1. A novel geospatial-machine learning framework that incorporates spatial dependence into conventional classification pipelines for context-aware bird strike risk assessment.
-2. Operationalization of spatial information (spatial lag and Moran eigenvector features) as an active component of the predictive process rather than background data.
-3. Improved severity classification: SMRF improves the F1-score by **22.4 percentage points** over an otherwise identical non-spatial random forest.
-4. Spatial risk mapping and statistically significant hotspot/coldspot detection (Local Moran's I and Getis-Ord G*ᵢ).
-5. Identification of seasonal-spatial interactions and short peak-risk windows to support proactive, location-aware wildlife hazard management.
+1. **Novel Geospatial-Machine Learning Framework:** An integrated predictive framework is proposed that incorporates geospatial learning techniques into conventional machine learning pipelines, enabling more context-aware bird strike risk assessment.
+2. **Operationalization of Spatial Features:** Spatial information is utilized as an active and dynamic component of the predictive process rather than merely as supplementary background data. This allows the model to better capture localized risk patterns under varying environmental and operational conditions.
+3. **Enhanced Predictive Performance:** The proposed framework improves the identification and prediction of high-risk bird strike zones by incorporating spatial dependencies and spatial autocorrelation structures, leading to more accurate and reliable risk estimates.
+4. **Spatial Risk Mapping and Hotspot Detection:** Geospatial risk maps are generated and statistically significant bird strike hotspots are identified, providing valuable insights into the spatial distribution of aviation wildlife hazards.
+5. **Support for Proactive Aviation Safety Management:** The framework enables airport authorities and wildlife management teams to implement spatially targeted mitigation measures through the early identification of emerging and evolving risk zones.
+6. **Integration of Spatial Analysis and Machine Learning:** The study bridges the gap between spatial analytics and machine learning by establishing a unified framework capable of producing accurate, interpretable, and location-aware predictions for complex aviation environments.
+
+Overall, this research advances aviation risk analytics by introducing a spatially intelligent predictive modeling framework that supports data-driven decision-making and more effective bird strike mitigation strategies.
+
 
 ## Method
 
