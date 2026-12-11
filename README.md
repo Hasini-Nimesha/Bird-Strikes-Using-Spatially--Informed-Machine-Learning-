@@ -4,7 +4,7 @@ This repository contains the code used for modeling the spatial epidemiology of 
 
 ## Framework
 
-![Framework](figures/BirdStrikes Methodology.png)
+![Framework](figures/BirdStrikesMethodology.png)
 
 ## Overview
 
